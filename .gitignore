@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+build/
+dist/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Generated data
+data/processed_news.json
+
+# IDE and OS files
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Cache and logs
+*.log
+*.cache
+pip-wheel-metadata/
